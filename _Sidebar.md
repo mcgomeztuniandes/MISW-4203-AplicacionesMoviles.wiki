@@ -1,4 +1,5 @@
 #### Inception
+* [Contrato](contrato)
 * [Backlog / Planeación](backlog-planeacion)
 * Estimación de esfuerzo
 * Diseño UX/UI
