@@ -1,5 +1,5 @@
 #### Inception
-* Backlog
+* Backlog / Planeación
 * Estimación de esfuerzo
 * Diseño UX/UI
 * Retrospectiva
