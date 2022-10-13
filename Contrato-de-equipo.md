@@ -5,3 +5,10 @@
 | 3        | Nos comprometemos a colaborar a nuestros compañeros para solucionar problemas y resolver las dudas que tengan con el fin de lograr las metas propuestas                                                                                                            |
 | 4        | Nos comprometemos a codificar haciendo uso de las buenas prácticas (clean code) para facilitar las integraciones del trabajo de cada uno de los integrantes del equipo                                                                                             |
 | 5        | Antes de realizar acciones que puedan comprometer el trabajo de todo el equipo, tales como integraciones, ajustes en las ramas de desarrollo o reléase, nos comprometemos a consultar a los demás integrantes del grupo para garantizar la integridad del producto |
+
+
+| Reunión    | Día                   | Hora                   | Actividad                                                                         |
+| ---------- | --------------------- | ---------------------- | --------------------------------------------------------------------------------- |
+| Planeación | Lunes                 | 8:00 p. m.             | Planeación de actividades de la semana y asignación de tareas                     |
+| Dailys     | Martes a viernes      | 8:00 p. m.             | Seguimiento a los avances de cada integrante                                      |
+| Entrega    | Al final de la semana | Según  dis´ponibilidad | Revisión del entregable  y envío del trabajo por los canales oficiales del curso. |
