@@ -9,17 +9,20 @@
 * Estrategia de pruebas
 * Artefactos de pruebas
 * APK
+* Retrospectiva
 -----------
 #### Sprint 2
 * Documento de Diseño / Arquitectura
 * Estrategia de pruebas
 * Artefactos de pruebas
 * APK
+* Retrospectiva
 -----------
 ##### Sprint 3
 * Documento de Diseño / Arquitectura
 * Estrategia de pruebas
 * Artefactos de pruebas
 * APK
+* Retrospectiva
 
 
