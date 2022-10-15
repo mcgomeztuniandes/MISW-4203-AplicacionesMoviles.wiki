@@ -4,6 +4,7 @@
 * [Estimación de esfuerzo - Tareas](Tareas)
 * Diseño UX/UI
 * Retrospectiva
+* Reunión Semana 1
 -----------
 #### Sprint 1
 * Documento de Diseño / Arquitectura
