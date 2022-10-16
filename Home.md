@@ -2,7 +2,7 @@
 
 |Equipo                  | Nombre              |Horario de reuniones|
 |-------------------------|-----------------------------|----|
-| xx   | Manualidades y Programación   |Lunes - Viernes 8 pm |
+| 15   | Manualidades y Programación   |Lunes - Viernes 8 pm |
 
 ### Planeación 
 | Item |Horario de reuniones|
