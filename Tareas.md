@@ -1,12 +1,3 @@
-## Estimación de Esfuerzo
-
-### Estimación HU Base
-![image](https://user-images.githubusercontent.com/99267339/196305569-e1c42a68-d5ed-4f77-9125-1759aa443142.png)
-
-### Calculo de la velocidad del Equipo
-![image](https://user-images.githubusercontent.com/99267339/196305620-6127e75c-2036-4ea2-b040-7df2d3367bbc.png)
-
-## Backlog
 
 | Historia de Usuario | Tareas                                                                         | Tiempo estimado | Responsable |
 | ------------------- | ------------------------------------------------------------------------------ | --------------- | ----------- |
