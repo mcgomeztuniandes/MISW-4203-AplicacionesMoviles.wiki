@@ -1,5 +1,3 @@
-## Estimación de Esfuerzo
-
 ### Estimación HU Base
 ![image](https://user-images.githubusercontent.com/99267339/196306980-01797307-d505-4049-b287-0175dfb0e566.png)
 
