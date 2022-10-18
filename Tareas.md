@@ -1,4 +1,4 @@
-| Historia de Usuario | Tareas                                                                                                                                                                      | Tiempo estimado | Responsable |
+| Historia de Usuario | Tareas                                                                                                                                                                      | Tiempo estimado (horas)  | Responsable |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- | ----------- |
 | HU001               | Maquetado de la vista de consultar catálogo de álbumes. [(ver tarea)](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/issues/9)                         | 3               |             |
 | HU001               | Creación del servicio de consumo de la API de álbumes. [(ver tarea)](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/issues/10)                         | 2               |             |
