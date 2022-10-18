@@ -1,3 +1,13 @@
+## Estimación de Esfuerzo
+
+### Estimación HU Base
+![image](https://user-images.githubusercontent.com/99267339/196306980-01797307-d505-4049-b287-0175dfb0e566.png)
+
+### Calculo de la velocidad del Equipo
+![image](https://user-images.githubusercontent.com/99267339/196307003-7f18dfe3-4937-4e1c-8a36-43c524f7396f.png)
+
+
+
 ## Listado de historias de usuario 
 
 | Identificador | Nombre                                           | Descripción                                                                                                  | Puntos de historia |
