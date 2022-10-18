@@ -18,3 +18,6 @@
 | HU006         | Consultar información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           | 3                  |
 | HU007         | Crear un album                                   | Como coleccionista quiero agregar un álbum al listado.                                                       | 5                  |
 | HU009         | Comentar un album                                | Como coleccionista quiero comentar un album para dar a conocer mi opinión.                                   | 2                  |
+
+
+_***La HU en negrilla, es la HU Base para el calculo de la velocidad.**_
