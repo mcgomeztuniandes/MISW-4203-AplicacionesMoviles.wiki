@@ -18,10 +18,6 @@
 * Artefactos de pruebas
 * APK
 * Retrospectiva
------------
-* Estrategia de pruebas
-* Artefactos de pruebas
-* APK
-* Retrospectiva
+
 
 
