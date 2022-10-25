@@ -12,6 +12,7 @@
 * Artefactos de pruebas
 * APK
 * Retrospectiva
+* [Reunión semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/d_castrog2_uniandes_edu_co/EVMoRLJNVDZCqLOPx7bbrXAB74iebTbQWlHxP8EuC5eAOw)
 -----------
 #### Sprint 2
 * Estrategia de pruebas
