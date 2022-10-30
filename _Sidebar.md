@@ -8,6 +8,7 @@
 * [Reunión Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/d_castrog2_uniandes_edu_co/EVJXHvyaZyxOpe1yeWYa-zcBpo_lFzDAV6n71dWPzdINGg)
 -----------
 #### Sprint 1
+* Documento de arquitectura
 * Estrategia de pruebas
 * Artefactos de pruebas
 * APK
