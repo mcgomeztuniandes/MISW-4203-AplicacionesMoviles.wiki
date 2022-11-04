@@ -14,6 +14,7 @@
 * APK
 * Retrospectiva
 * [Reunión semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/d_castrog2_uniandes_edu_co/EVMoRLJNVDZCqLOPx7bbrXAB74iebTbQWlHxP8EuC5eAOw)
+* [Reunión semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/mc_gomezt1_uniandes_edu_co/EeSHu-zXzsJEn-HhLk_Wp5UBY0-lmv_dib3X-yA85iPZcg)
 -----------
 #### Sprint 2
 * Estrategia de pruebas
