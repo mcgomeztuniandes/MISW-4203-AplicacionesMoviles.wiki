@@ -4,6 +4,11 @@ Los resultados de las pruebas manuales fueron reportados como [Issues](https://g
 
 # Pruebas E2E
 
+### API 22 - MotoOneAction
+![API 22 MotoOne](https://user-images.githubusercontent.com/35924986/200182261-49fec255-6847-427f-81ee-535e49274928.png)
+
+_**Video de la ejecución de la prueba:**_ [ver video](https://uniandes-my.sharepoint.com/:i:/r/personal/af_ostor10_uniandes_edu_co/Documents/MISO202215/202215Moviles/Sprint1/VideosE2E/API%2022%20MotoOne.png?csf=1&web=1&e=c6Nqzw)
+
 ### API 23 - Pixel 5 
 
 ![API 23 Pixel 5 6 pul](https://user-images.githubusercontent.com/99267339/200181937-9c4a127d-82ff-4ec0-b5c8-4ef19a11d687.png)
