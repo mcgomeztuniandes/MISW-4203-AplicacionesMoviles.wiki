@@ -9,6 +9,9 @@ Los resultados de las pruebas manuales fueron reportados como [Issues](https://g
 
 _**Video de la ejecución de la prueba:**_ [ver video](https://uniandes-my.sharepoint.com/:v:/r/personal/af_ostor10_uniandes_edu_co/Documents/MISO202215/202215Moviles/Sprint1/VideosE2E/Pruebase2e_api22.mp4?csf=1&web=1&e=BmHg7y)
 
+_**Logs Espresso:**_ [ver logs](https://uniandes-my.sharepoint.com/:t:/r/personal/af_ostor10_uniandes_edu_co/Documents/MISO202215/202215Moviles/Sprint1/VideosE2E/LogsApi22.txt?csf=1&web=1&e=TolGmj)
+
+
 ### API 23 - Pixel 5 
 
 ![API 23 Pixel 5 6 pul](https://user-images.githubusercontent.com/99267339/200181937-9c4a127d-82ff-4ec0-b5c8-4ef19a11d687.png)
