@@ -1,6 +1,6 @@
 # Pruebas Exploratorias
 
-Los resultados de las pruebas manuales fueron reportados como [Issues](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/issues) con el label _Bug_
+Los resultados de las pruebas exploratorias fueron reportados como [Issues](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/issues) con el label _Bug_
 
 # Pruebas E2E
 
