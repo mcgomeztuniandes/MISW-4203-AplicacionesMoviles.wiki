@@ -8,7 +8,7 @@
 * [Reunión Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/d_castrog2_uniandes_edu_co/EVJXHvyaZyxOpe1yeWYa-zcBpo_lFzDAV6n71dWPzdINGg)
 ---------
 #### Sprint 1
-* [Documento de arquitectura](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/9946258/ArquitecturaVynilsApp-Sprint1.pdf)
+* [Documento de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/af_ostor10_uniandes_edu_co/ES4XhnVcBTZGqStEzOFe5eABr1GLeBRAU41ny4GCmlkmLw?e=pq2vbT)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/af_ostor10_uniandes_edu_co/Ecj6dPdi0mtLrrDdcOA8pI4BDnkfVyliXNCFe2_JlpIrUA?e=7wtAf0)
 * [Artefactos de pruebas](Artefactos-de-Pruebas)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_1)
