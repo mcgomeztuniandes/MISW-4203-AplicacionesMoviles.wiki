@@ -9,7 +9,7 @@
 ---------
 #### Sprint 1
 * [Documento de arquitectura](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/9946258/ArquitecturaVynilsApp-Sprint1.pdf)
-* [Estrategia de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/9945081/estrategia-pruebas-VynilsApp-Sprint1.pdf)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/af_ostor10_uniandes_edu_co/Ecj6dPdi0mtLrrDdcOA8pI4BDnkfVyliXNCFe2_JlpIrUA?e=7wtAf0)
 * [Artefactos de pruebas](Artefactos-de-Pruebas)
 * APK
 * Retrospectiva
