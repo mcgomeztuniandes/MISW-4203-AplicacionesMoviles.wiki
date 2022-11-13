@@ -13,7 +13,7 @@
 * [Escenarios de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/af_ostor10_uniandes_edu_co/EcxkgvJnUgNNlBQV3raOjKUB-anYXcw3TfFhd83zFAtQKA?e=lWv0NP)
 * [Artefactos de pruebas](Artefactos-de-Pruebas)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_1)
-* Retrospectiva
+* [Retrospectiva](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/wiki/Retrospectiva-Sprint1)
 * [Reunión semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/d_castrog2_uniandes_edu_co/EVMoRLJNVDZCqLOPx7bbrXAB74iebTbQWlHxP8EuC5eAOw)
 * [Reunión semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/mc_gomezt1_uniandes_edu_co/EeSHu-zXzsJEn-HhLk_Wp5UBY0-lmv_dib3X-yA85iPZcg)
 -----------
