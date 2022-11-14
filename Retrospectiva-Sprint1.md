@@ -1,4 +1,4 @@
 
 # Retrospectiva del Sprint 1
 
-![retrospectiva](https://user-images.githubusercontent.com/98657009/201531460-1a4b6e36-060e-42d0-9aa2-ee46296eed3b.png)
+![Retrospectiva](https://user-images.githubusercontent.com/99267339/201569099-13510a72-29ab-4bfa-8e56-a60d4cdd9d69.jpg)
