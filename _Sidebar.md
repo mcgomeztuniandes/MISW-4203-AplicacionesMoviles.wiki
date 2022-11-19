@@ -19,6 +19,7 @@
 -----------
 #### Sprint 2
 * [Reunión semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/mc_gomezt1_uniandes_edu_co/EawDEaaeoYFGhrLxFrTHui8Bfm8Shy6TUdoqeS8nDQA-ZQ?email=lh.cabra%40uniandes.edu.co&e=dTDIKV)
+* [Reunión semana 6](https://uniandes-my.sharepoint.com/:v:/r/personal/mc_gomezt1_uniandes_edu_co/Documents/Grabaciones/Planeaci%C3%B3n%20Semana%206-20221114_201202-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=oZLYll)
 * Estrategia de pruebas
 * Artefactos de pruebas
 * APK
