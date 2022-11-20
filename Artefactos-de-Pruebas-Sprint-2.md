@@ -4,6 +4,15 @@ Los resultados de las pruebas exploratorias fueron reportados como issues con el
 [(ver issues)](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/issues?q=label%3Abug) 
 # Pruebas E2E
 
+## Pruebas en dispositivos físicos
+### API 23 Tablet Lenovo TAB3 7Plus
+![image](https://user-images.githubusercontent.com/99267339/202877268-763ea8b3-0e12-48d5-8503-39371ca9fa81.png)
+
+_**Video de la ejecución de la prueba:**_ [ver video](https://uniandes-my.sharepoint.com/:v:/r/personal/af_ostor10_uniandes_edu_co/Documents/MISO202215/202215Moviles/Sprint2/VideosE2E/Pruebas%20e2e%20lenovo%20android%206.mp4?csf=1&web=1&e=Fg9Dx5)
+
+_**Logs Espresso:**_ [ver logs](https://uniandes-my.sharepoint.com/:t:/r/personal/af_ostor10_uniandes_edu_co/Documents/MISO202215/202215Moviles/Sprint2/VideosE2E/logs%20Tablet%20Lenovo%20Android%206.txt?csf=1&web=1&e=rHgcol)
+
+## Pruebas en dispositivos emulados
 ### API 22 - MotoOneAction
 ![Api22](https://user-images.githubusercontent.com/35924986/202875943-7cf96780-e007-4443-84c3-15a67887cd6b.png)
 
