@@ -5,7 +5,7 @@ Los resultados de las pruebas exploratorias fueron reportados como issues con el
 # Pruebas E2E
 
 ## Pruebas en dispositivos físicos
-### API 23 Tablet Lenovo TAB3 7Plus
+### API 23 - Tablet Lenovo TAB3 7Plus
 ![image](https://user-images.githubusercontent.com/99267339/202877268-763ea8b3-0e12-48d5-8503-39371ca9fa81.png)
 
 _**Video de la ejecución de la prueba:**_ [ver video](https://uniandes-my.sharepoint.com/:v:/r/personal/af_ostor10_uniandes_edu_co/Documents/MISO202215/202215Moviles/Sprint2/VideosE2E/Pruebas%20e2e%20lenovo%20android%206.mp4?csf=1&web=1&e=Fg9Dx5)
