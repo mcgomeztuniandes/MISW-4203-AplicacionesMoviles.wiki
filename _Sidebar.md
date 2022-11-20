@@ -25,6 +25,4 @@
 * [Estrategia de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10048281/estrategia-pruebas-VynilsApp-Sprint2.pdf)
 * [Escenarios de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10048389/inventario-pruebas-2e2.xlsx)
 * [Artefactos de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/wiki/Artefactos-de-Pruebas-Sprint-2)
-
-
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_2)
