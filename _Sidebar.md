@@ -22,7 +22,7 @@
 * [Documento de arquitectura](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10048253/ArquitecturaVynilsApp-Sprint2.pdf)
 * [Reunión semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/mc_gomezt1_uniandes_edu_co/EawDEaaeoYFGhrLxFrTHui8Bfm8Shy6TUdoqeS8nDQA-ZQ?email=lh.cabra%40uniandes.edu.co&e=dTDIKV)
 * [Reunión semana 6](https://uniandes-my.sharepoint.com/:v:/r/personal/mc_gomezt1_uniandes_edu_co/Documents/Grabaciones/Planeaci%C3%B3n%20Semana%206-20221114_201202-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=oZLYll)
-* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/r/personal/af_ostor10_uniandes_edu_co/Documents/MISO202215/202215Moviles/Sprint2/Estrategia%20de%20pruebas.pdf?csf=1&web=1&e=S2mnAy)
+* [Estrategia de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10048281/estrategia-pruebas-VynilsApp-Sprint2.pdf)
 * [Escenarios de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10048265/inventario-pruebas-2e2.pdf)
 * [Artefactos de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/wiki/Artefactos-de-Pruebas-Sprint-2)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_2)
