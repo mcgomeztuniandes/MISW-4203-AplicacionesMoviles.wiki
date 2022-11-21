@@ -27,5 +27,5 @@
 * [Artefactos de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/wiki/Artefactos-de-Pruebas-Sprint-2)
 * [Burndown Chart](Burndown-Chart)
 * [Perfilamiento](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10050861/Perfilamiento.pdf)
-* [Micro-optimizaciones]()
+* [Micro-optimizaciones](Micro-optimizaciones)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_2)
