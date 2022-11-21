@@ -26,6 +26,10 @@ Para depurar estos warnings se creó una rama temporal llamada `tmp_micro-optimi
 
 ![image](https://user-images.githubusercontent.com/99267339/202936137-21b4df2d-8812-4af3-a043-74693ba97584.png)
 
+4. Se eliminaron librerías Kotlin no usadas.
+ 
+![EliminacionLibrerias](https://user-images.githubusercontent.com/35924986/202938099-66aada26-ff2c-4c47-b612-dda7c158f96b.png)
+
 
 ### Overdraw
 
