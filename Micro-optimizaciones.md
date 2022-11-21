@@ -1,3 +1,4 @@
+## Inspección de código estático con Lint
 
 ![image](https://user-images.githubusercontent.com/99267339/202934447-59dd51be-826e-4de2-890f-ff6dea872d31.png)
 
@@ -48,3 +49,8 @@ Este warning lo presentan los siguientes archivos
 Para todos se cambió la linea de código `notifyDataSetChanged()` por `notifyItemChanged(1)`, la cual es la manera más recomendada de acuerdo a la documentación oficial. Como es exactamente el mismo cambio, solo se muestra la evidencia en uno de los archivos pero el cambió se realizó para todos.
 
 ![image](https://user-images.githubusercontent.com/99267339/202935218-ebbbc509-0f0a-4752-ab44-92b0bc6c68db.png)
+
+## Resultado
+Luego de haber realizado los cambios, se volvió a realizar la inspección con Lint, en la que ya no se evidencias los _warnings_ para la categoria _performance_
+
+![image](https://user-images.githubusercontent.com/99267339/202936682-b42c4a67-51a5-45cf-927f-d8a7fa1d3b54.png)
