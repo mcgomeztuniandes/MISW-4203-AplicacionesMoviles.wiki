@@ -26,10 +26,6 @@ Para depurar estos warnings se creó una rama temporal llamada `tmp_micro-optimi
 
 ![image](https://user-images.githubusercontent.com/99267339/202936137-21b4df2d-8812-4af3-a043-74693ba97584.png)
 
-4. Se eliminaron librerías Kotlin no usadas.
- 
-![EliminacionLibrerias](https://user-images.githubusercontent.com/35924986/202938099-66aada26-ff2c-4c47-b612-dda7c158f96b.png)
-
 
 ### Overdraw
 
@@ -53,6 +49,12 @@ Este warning lo presentan los siguientes archivos
 Para todos se cambió la linea de código `notifyDataSetChanged()` por `notifyItemChanged(1)`, la cual es la manera más recomendada de acuerdo a la documentación oficial. Como es exactamente el mismo cambio, solo se muestra la evidencia en uno de los archivos pero el cambió se realizó para todos.
 
 ![image](https://user-images.githubusercontent.com/99267339/202935218-ebbbc509-0f0a-4752-ab44-92b0bc6c68db.png)
+
+### Otras optimizaciones
+Otra parte importante es eliminar todas las instrucciones de código que no están siendo utilizadas y que se inyectaron en algún momento. Estos items no los detecta la herramienta Lint, sin embargo, también se realizaron ajustes en este sentido. Para ello se eliminaron del código las importaciones en los archivos Kotlin `*.kt` como se evidencia en la siguiente imágen
+
+![image](https://user-images.githubusercontent.com/99267339/202938613-c71c8022-eacd-4798-a8bc-7fe850bdaf1d.png)
+
 
 ## Resultado
 Luego de haber realizado los cambios, se volvió a realizar la inspección con Lint, en la que ya no se evidencias los _warnings_ para la categoria _performance_
