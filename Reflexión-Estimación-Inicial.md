@@ -6,4 +6,4 @@ En la renunión de planeación se revisó que la estimación realizada para el s
 
 Por otra parte, llegamos a la conlusión que la curva de aprendizaje del lenguaje Kotlin fue menor a la esperada debido a que era una tecnología nueva para todos los integrantes del equipo. 
 
-Por tanto, concluimos que estabamos en la capacidad de implementar las tres HU de usuario comprometidas dada la experiencia del sprint 1, es decir, no vimos la necesidad de hacer cambios en la estimación. 
+Por tanto, concluimos que estabamos en la capacidad de implementar las tres historias de usuario comprometidas dada la experiencia del sprint 1, es decir, no vimos la necesidad de hacer cambios en la estimación. 
