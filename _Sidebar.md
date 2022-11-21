@@ -29,3 +29,4 @@
 * [Perfilamiento](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10051309/Perfilamiento.pdf)
 * [Micro-optimizaciones](Micro-optimizaciones)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_2)
+* [Reflexión estimación]()
