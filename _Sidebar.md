@@ -26,5 +26,5 @@
 * [Escenarios de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10050888/inventario-pruebas-e2e.xlsx)
 * [Artefactos de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/wiki/Artefactos-de-Pruebas-Sprint-2)
 * [Perfilamiento](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10050861/Perfilamiento.pdf)
-* [Burndown Chart]()
+* [Burndown Chart](Burndown-Chart)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_2)
