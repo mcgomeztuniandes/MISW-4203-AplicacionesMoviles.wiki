@@ -7,7 +7,7 @@ Teniendo en cuenta lo anterior, en la gráfica de velocidad se puede observa que
 | HU    | Descripción                                      | PUH | Sprint |
 |-------|--------------------------------------------------|-----|--------|
 | HU001 | Consultar catálogo de álbumes                    | 2   | 1      |
-| HU002* | Consultar la información detallada de un álbum   | 3   | 1      |
+| HU002*| Consultar la información detallada de un álbum   | 3   | 1      |
 | HU003 | Consultar el listado de artistas                 | 2   | 2      |
 | HU004 | Consultar la información detallada de un artista | 3   | 2      |
 | HU005 | Consultar listado de colecciones                 | 2   | 2      |
