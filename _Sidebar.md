@@ -39,7 +39,7 @@
 * [Estrategia de pruebas]
 * [Escenarios de pruebas]
 * [Artefactos de pruebas]
-* [Burndown Chart]
+* [Burndown Chart](Burndown-Chart-Final)
 * [Perfilamiento]
 * [Micro-optimizaciones]
 * [Análisis de Accesibilidad]
