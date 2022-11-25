@@ -30,3 +30,19 @@
 * [Micro-optimizaciones](Micro-optimizaciones)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_2)
 * [Reflexión estimación](Reflexión-Estimación-Inicial)
+------------
+#### Sprint 3
+
+* [Documento de arquitectura]
+* [Reunión semana 6]
+* [Reunión semana 7]
+* [Estrategia de pruebas]
+* [Escenarios de pruebas]
+* [Artefactos de pruebas]
+* [Burndown Chart]
+* [Perfilamiento]
+* [Micro-optimizaciones]
+* [Análisis de Accesibilidad]
+* [APK]
+* [Reflexión estimación sprint 2]
+* [Retrospectiva Inception]
