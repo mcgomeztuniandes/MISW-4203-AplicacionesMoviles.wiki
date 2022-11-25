@@ -34,8 +34,8 @@
 #### Sprint 3
 
 * [Documento de arquitectura]
-* [Reunión semana 6]
 * [Reunión semana 7]
+* [Reunión semana 8]
 * [Estrategia de pruebas]
 * [Escenarios de pruebas]
 * [Artefactos de pruebas]
