@@ -41,7 +41,7 @@
 * [Artefactos de pruebas](Artefactos-de-Pruebas-Sprint-3)
 * [Burndown Chart](Burndown-Chart-Final)
 * [Perfilamiento]
-* [Micro-optimizaciones]
+* [Micro-optimizaciones](Micro-optimizaciones-Sprint-3)
 * [Análisis de Accesibilidad]
 * [APK]
 * [Reflexión estimación sprint 3](Reflexión-estimacion-sprint-3)
