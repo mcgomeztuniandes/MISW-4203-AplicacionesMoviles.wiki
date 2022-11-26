@@ -44,5 +44,5 @@
 * [Micro-optimizaciones]
 * [Análisis de Accesibilidad]
 * [APK]
-* [Reflexión estimación sprint 2]
+* [Reflexión estimación sprint 3](Reflexión-estimacion-sprint-3)
 * [Retrospectiva Inception]
