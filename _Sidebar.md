@@ -37,7 +37,7 @@
 * [Reunión semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/mc_gomezt1_uniandes_edu_co/ERmxhDezm1tHteMzOWdMQhQB6q9eIXxBmotpZfD4JAvYjw)
 * [Reunión semana 8]
 * [Estrategia de pruebas]
-* [Escenarios de pruebas]
+* [Escenarios de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10096624/inventario-pruebas-e2e_sprint3.xlsx)
 * [Artefactos de pruebas]
 * [Burndown Chart](Burndown-Chart-Final)
 * [Perfilamiento]
