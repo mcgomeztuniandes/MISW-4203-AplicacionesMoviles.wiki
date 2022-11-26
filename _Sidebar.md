@@ -38,7 +38,7 @@
 * [Reunión semana 8]
 * [Estrategia de pruebas]
 * [Escenarios de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10096624/inventario-pruebas-e2e_sprint3.xlsx)
-* [Artefactos de pruebas]
+* [Artefactos de pruebas](Artefactos-de-Pruebas-Sprint-3)
 * [Burndown Chart](Burndown-Chart-Final)
 * [Perfilamiento]
 * [Micro-optimizaciones]
