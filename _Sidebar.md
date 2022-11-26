@@ -33,7 +33,7 @@
 ------------
 #### Sprint 3
 
-* [Documento de arquitectura]
+* [Documento de arquitectura](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10097101/ArquitecturaVynilsApp-Sprint3.pptx)
 * [Reunión semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/mc_gomezt1_uniandes_edu_co/ERmxhDezm1tHteMzOWdMQhQB6q9eIXxBmotpZfD4JAvYjw)
 * [Reunión semana 8]
 * [Estrategia de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10096684/estrategia-pruebas-VynilsApp-Sprint3.pdf)
