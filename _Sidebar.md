@@ -8,7 +8,7 @@
 * [Reunión Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/d_castrog2_uniandes_edu_co/EVJXHvyaZyxOpe1yeWYa-zcBpo_lFzDAV6n71dWPzdINGg)
 ---------
 #### Sprint 1
-* [Documento de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/af_ostor10_uniandes_edu_co/ES4XhnVcBTZGqStEzOFe5eABr1GLeBRAU41ny4GCmlkmLw?e=pq2vbT)
+* [Documento de arquitectura](https://uniandes-y.sharepoint.com/:b:/g/personal/af_ostor10_uniandes_edu_co/ES4XhnVcBTZGqStEzOFe5eABr1GLeBRAU41ny4GCmlkmLw?e=pq2vbT)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/af_ostor10_uniandes_edu_co/EXMcPWdtdvhLk0SUakG9CqgBknSyCfClSVwW6IctDoCtDw?e=6yrzYN)
 * [Escenarios de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/af_ostor10_uniandes_edu_co/EcxkgvJnUgNNlBQV3raOjKUB-anYXcw3TfFhd83zFAtQKA?e=lWv0NP)
 * [Artefactos de pruebas](Artefactos-de-Pruebas)
