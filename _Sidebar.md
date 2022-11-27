@@ -30,6 +30,8 @@
 * [Micro-optimizaciones](Micro-optimizaciones)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_2)
 * [Reflexión estimación](Reflexión-Estimación-Inicial)
+* [Retropestiva Sprint2](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/wiki/Retrospectiva-Sprint-2)
+
 ------------
 #### Sprint 3
 
@@ -40,9 +42,9 @@
 * [Escenarios de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10096624/inventario-pruebas-e2e_sprint3.xlsx)
 * [Artefactos de pruebas](Artefactos-de-Pruebas-Sprint-3)
 * [Burndown Chart](Burndown-Chart-Final)
-* [Perfilamiento]
+* [Perfilamiento](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10098706/Perfilamiento.Android.Studio.pdf)
 * [Micro-optimizaciones](Micro-optimizaciones-Sprint-3)
 * [Análisis de Accesibilidad](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10098682/Pruebas.de.accesibilidad.pdf)
 * [APK]
 * [Reflexión estimación sprint 3](Reflexión-estimacion-sprint-3)
-* [Retrospectiva Inception]
+* [Retrospectiva Sprint3]
