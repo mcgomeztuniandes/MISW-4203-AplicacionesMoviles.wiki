@@ -38,6 +38,7 @@
 * [Documento de arquitectura](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10097104/ArquitecturaVynilsApp-Sprint3.pdf)
 * [Reunión semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/mc_gomezt1_uniandes_edu_co/ERmxhDezm1tHteMzOWdMQhQB6q9eIXxBmotpZfD4JAvYjw)
 * [Reunión semana 8]
+* [Pruebas de reconocimiento](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10098782/Prueba.de.reconocimiento-.Monkey.-.Firebase.pdf)
 * [Estrategia de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10096684/estrategia-pruebas-VynilsApp-Sprint3.pdf)
 * [Escenarios de pruebas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10096624/inventario-pruebas-e2e_sprint3.xlsx)
 * [Artefactos de pruebas](Artefactos-de-Pruebas-Sprint-3)
