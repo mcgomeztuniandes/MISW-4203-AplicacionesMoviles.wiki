@@ -48,4 +48,4 @@
 * [Análisis de Accesibilidad](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10099011/Pruebas.de.accesibilidad.pdf)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_3)
 * [Reflexión estimación sprint 3](Reflexión-estimacion-sprint-3)
-* [Retrospectiva Sprint3]
+* [Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
