@@ -8,4 +8,3 @@
 * Siempre debemos aplicar buenas prácticas de desarrollo para garantizar la calidad del entregable y reducir la deuda técnica.
 * El uso de una arquitectura de referencia permite el desarrollo de las historias de usuario de manera estructurada.
 * Diseñar y aplicar pruebas end-to-end en la aplicación móvil construida por el equipo permite verificar el correcto funcionamiento de la aplicación. 
-* 
