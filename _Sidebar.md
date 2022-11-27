@@ -42,7 +42,7 @@
 * [Burndown Chart](Burndown-Chart-Final)
 * [Perfilamiento]
 * [Micro-optimizaciones](Micro-optimizaciones-Sprint-3)
-* [Análisis de Accesibilidad]
+* [Análisis de Accesibilidad](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10098669/Pruebas.de.accesibilidad.pdf)
 * [APK]
 * [Reflexión estimación sprint 3](Reflexión-estimacion-sprint-3)
 * [Retrospectiva Inception]
