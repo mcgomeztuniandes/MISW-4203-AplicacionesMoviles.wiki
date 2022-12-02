@@ -45,7 +45,7 @@
 * [Burndown Chart](Burndown-Chart-Final)
 * [Perfilamiento](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10098706/Perfilamiento.Android.Studio.pdf)
 * [Micro-optimizaciones](Micro-optimizaciones-Sprint-3)
-* [Uso de buenas prácticas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10142918/Uso.de.buenas.practicas.pdf)
+* [Uso de buenas prácticas](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10142944/Uso.de.buenas.practicas.pdf)
 * [Análisis de Accesibilidad](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/files/10099011/Pruebas.de.accesibilidad.pdf)
 * [APK](https://github.com/mcgomeztuniandes/MISW-4203-AplicacionesMoviles/tree/main/app/Sprint_3)
 * [Reflexión estimación sprint 3](Reflexión-estimacion-sprint-3)
